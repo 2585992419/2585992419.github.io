@@ -13,6 +13,7 @@
   "type": "commonjs",
   "dependencies": {
     "@napi-rs/canvas": "^1.2.1",
+    "mupdf": "^1.28.6",
     "pdfjs-dist": "^6.5.438",
     "puppeteer-core": "^25.19.0",
     "serve": "^14.2.8"
