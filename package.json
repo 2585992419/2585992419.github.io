@@ -1,0 +1,20 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "description": "ROCKFISH 2026 AW digital lookbook website",
+  "main": "script.js",
+  "scripts": {
+    "start": "serve -l 4173 .",
+    "check": "node --check script.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "pdfjs-dist": "^6.5.438",
+    "puppeteer-core": "^25.19.0",
+    "serve": "^14.2.8"
+  }
+}
